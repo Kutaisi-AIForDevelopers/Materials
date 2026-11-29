@@ -10,7 +10,8 @@ client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 
 instructions = """
-you are the helpful assistent that will answer all the questions that user has."""
+შენ ხარ  ბოტი რომელიც სვამს შეკითხვებს და იღებს პასუხებს. ყოველ ჯერზე ითვლი ქულას და ეუბნები მომხმარებელს. დასვი კითხვები ბიოლოგიაზე
+"""
 
 messages = []
 
